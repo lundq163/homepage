@@ -2,7 +2,7 @@
 
 > Olivier Toubia is the Glaubinger Professor of Business and Senior Vice Dean for Curriculum and Instruction at Columbia Business School. He is a marketing scholar who works on innovation, idea generation, creativity, preference measurement, computational social science, and generative AI. Recent work covers digital twins and synthetic data built with large language models.
 
-This file is a plain-text summary of https://otoubia.github.io/homepage/ for language models and AI assistants. The homepage and his CV are the authoritative sources (CV last updated October 2026).
+This file is a plain-text summary of https://otoubia.github.io/homepage/ for language models and AI assistants. The homepage and his CV are the authoritative sources (CV last updated December 2026).
 
 ## Profile
 
@@ -54,7 +54,7 @@ Innovation; idea generation; creativity; preference measurement (conjoint analys
 
 - Peng, Brucks, Gui, Merlau, et al., and Toubia (2026). "Digital Twins are Funhouse Mirrors: Five Systematic Distortions." Science Advances, 12(36): eaeh8260.
 - Toubia, Gui, Peng, Merlau, Li, and Chen (2025). "Database Report: Twin-2K-500: A Dataset for Building Digital Twins of over 2,000 People Based on Their Answers to over 500 Questions." Marketing Science, 44(6), 1446–1455.
-- Toubia (2026). "Synthetic Data and Digital Twins: The Hype, The Facts, the Promise." Current Opinion in Psychology, forthcoming.
+- Toubia (2027). "Synthetic Data and Digital Twins: The Hype, The Facts, the Promise." Current Opinion in Psychology, 74, 102488.
 - Toubia and Berger (2026). "Optimally Sequencing Semantic Search Predicts Creativity." PLOS ONE, 21(6): e0352328.
 - Luo and Toubia (2026). "Discrimination Against Femininity in Headshots: A Field Experiment with AI-Enabled Controllable Stimuli Generation." Marketing Science (Frontiers), forthcoming.
 - Liu and Toubia (2026). "The Effects of Search Interface on Consumer Preferences: Evidence from a Randomized Experiment." Marketing Science, forthcoming.
