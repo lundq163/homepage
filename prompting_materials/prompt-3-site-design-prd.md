@@ -8,8 +8,8 @@ Copy the prompt below and fill in the bracketed parts.
 >
 > [link] - [explanation of a feature you like about it] / [any feature you don't want considered]
 >
-> Also, I created this design document to help guide the look of the site. Please also take this into consideration: https://github.com/lundq163/cbs-personal-portfolio-starter/blob/main/portfolio-design-template.svg
+> Also, I created this design document to help guide the look of the site. Please also take this into consideration: [link or file path to your filled-in design document]
 >
 > The current constraints are that it must stay on GitHub Pages, free tools only, and maintain its mobile-friendliness. We will iterate through the following PRD sections, focusing on one at a time: goals and audience, pages and sections, features, design system (colors, fonts, layout), content I need to provide, constraints, acceptance criteria, and phased build steps. Ask up to 5 clarifying questions per round. After the full iteration, the final output will be a prompt that I can paste in a new session so we can begin rebuilding the site.
 
-Tip: fill in the [design board](portfolio-design-template.pptx) first so you have your design choices ready.
+Tip: fill in the design board first ([PowerPoint](portfolio-design-template.pptx) or [SVG](portfolio-design-template.svg)), save your copy, and attach it or give its link or file path where the prompt asks for your design document.
