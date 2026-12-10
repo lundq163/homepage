@@ -1,0 +1,5 @@
+# Prompt 1 (in session): turn your resume into a homepage
+
+Copy the prompt below into Gemini (or ChatGPT or Claude) and fill in the bracketed parts.
+
+> My resume: [attach your resume file, or paste its full text here]. My LinkedIn profile is: [https://www.linkedin.com/in/XXX]. Turn this into a one-page personal homepage as two files: index.html for the content and style.css for all styling, linked from index.html with `<link rel="stylesheet" href="style.css">`. Use no inline styles and no external libraries. The vibe should be: [professional and casual]. Avoid emojis. The color scheme should be: [blue, preferably Columbia blue]. Navigation should be: [streamlined]. Make it clean and mobile-friendly. Keep the same section order as my resume, but feel free to use tiles or make navigation easier across sections. Use only the information I give you and do not invent anything. Leave out my phone number, home address and any other private details, and tell me if you see anything I should remove before publishing. Return both complete files, each in its own code block labeled with its file name, so I can copy and paste them directly into GitHub.
